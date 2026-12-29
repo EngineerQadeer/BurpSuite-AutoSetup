@@ -1,14 +1,14 @@
-# 🔐 BrupSuite Pro
+#  BrupSuite Pro
 
 BrupSuite Pro is a customized toolkit designed to enhance penetration testing workflows using Burp Suite. This repository provides a streamlined setup for security professionals and enthusiasts who want to automate and optimize their Burp Suite experience.
 
-## 🚀 Features
+##  Features
 
 - **Pre-configured Loader**: Simplifies launching Burp Suite with custom settings.
 - **PowerShell Installer**: Automates setup and environment configuration.
 - **Custom Icon**: Adds a polished visual touch for desktop integration.
 
-## 📸 Follow Screenshots in Sequence
+##  Follow Screenshots in Sequence
 
 <p>
   <img src="https://i.ibb.co/Hf3dq2J9/1.jpg" alt="Main Interface" style="border: 2px solid #000; display: block; margin-bottom: 20px;" />
@@ -29,7 +29,7 @@ BrupSuite Pro is a customized toolkit designed to enhance penetration testing wo
 </p>
 
 
-## 📦 Files Included
+##  Files Included
 
 | File Name        | Description                                      |
 |------------------|--------------------------------------------------|
@@ -37,7 +37,7 @@ BrupSuite Pro is a customized toolkit designed to enhance penetration testing wo
 | `loader.jar`     | Java-based loader for launching Burp Suite Pro   |
 | `burp_suite.ico` | Custom icon for desktop shortcut                 |
 
-## 🛠️ Installation
+##  Installation
 
 1. Clone this repository:
    ```bash
@@ -45,10 +45,10 @@ BrupSuite Pro is a customized toolkit designed to enhance penetration testing wo
    
 Launch Burp Suite using `loader.jar`.
 
-> ⚠️ **Note:** Ensure Java is installed and your system allows execution of PowerShell scripts.
+>  **Note:** Ensure Java is installed and your system allows execution of PowerShell scripts.
 
-## 📄 License
+##  License
 This project is licensed under the **AGPL-3.0**. See the [LICENSE](LICENSE) file for details.
 
-## 🙌 Contributing
+##  Contributing
 Pull requests are welcome! If you have suggestions or improvements, feel free to fork the repo and submit a PR.
